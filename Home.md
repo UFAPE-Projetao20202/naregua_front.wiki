@@ -1,3 +1,5 @@
+<img src="https://github.com/UFAPE-Projetao20202/naregua/blob/main/artefatos/header_wiki.png" width="1250" height="250">
+
 ## Bem vindo ao NaRégua!
 
 ***
